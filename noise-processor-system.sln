@@ -1,0 +1,29 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "telemetry-rabbit-client", "telemetry-rabbit-client", "{F7B094AE-DC5B-FAED-15EA-0DE3AAEE0A56}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TelemetryRabbitClient", "telemetry-rabbit-client\TelemetryRabbitClient.csproj", "{A1F55EEB-D9CB-466B-8C20-6F8D998A225B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A1F55EEB-D9CB-466B-8C20-6F8D998A225B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1F55EEB-D9CB-466B-8C20-6F8D998A225B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1F55EEB-D9CB-466B-8C20-6F8D998A225B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1F55EEB-D9CB-466B-8C20-6F8D998A225B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{A1F55EEB-D9CB-466B-8C20-6F8D998A225B} = {F7B094AE-DC5B-FAED-15EA-0DE3AAEE0A56}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0F5C480C-629E-419C-AE8E-F0453815650E}
+	EndGlobalSection
+EndGlobal
